@@ -16,7 +16,7 @@ Built a fully functional 4-tab Excel budget tracking workbook from scratch for a
 
 | Tab | Name | Purpose |
 |---|---|---|
-| 1 | Transactions | Raw monthly expense log — 240 rows, 6 categories |
+| 1 | Transactions | Raw monthly expense log — 182 rows, 6 categories |
 | 2 | Power Query | Auto-clean and categorize entries on refresh |
 | 3 | Pivot Summary | Month-by-category breakdown via Pivot Table |
 | 4 | Dashboard | Executive KPIs, variance flags, 12-month trend chart |
